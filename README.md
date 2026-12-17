@@ -32,6 +32,18 @@ The *Plus* edition adds an **offline AI assistant** that understands everyday Sy
 
 ---
 
+## 📸 Screenshots
+
+> Screens below use demo data.
+
+<p align="center"><b>Dashboard — profit breakdown, pending approvals and how many blocks current materials can produce</b><br/><img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/fusoul-dashboard.png" alt="Dashboard"/></p>
+
+| Workers &amp; payroll | AI assistant — production entry awaiting confirmation |
+|---|---|
+| <img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/fusoul-workers.png" alt="Workers"/> | <img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/fusoul-assistant.png" alt="AI assistant"/> |
+
+---
+
 ## ✨ Features
 
 | Module | What it does |
